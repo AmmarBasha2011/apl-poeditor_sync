@@ -1,0 +1,20 @@
+{
+  "name": "poeditor_sync",
+  "package": "poeditor-sync",
+  "version": "1.0.0",
+  "title": "مكتبة poeditor_sync للغة APL",
+  "description": "مكتبة cmd للغة APL. كلمات عربية للغة APL تلف حزمة cmd.",
+  "entry": "poeditor_sync_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poeditor-sync"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "poeditor_sync"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-poeditor_sync"
+}
